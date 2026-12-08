@@ -2,6 +2,7 @@
 name: technical-design
 description: >-
   生产级前期系统架构、技术方案设计 (TDD/RFC)、数据建模与算法状态机规范技能。
+  当任务涉及新功能技术方案设计、系统架构评审、TDD/RFC 编写、数据库领域建模或复杂状态机/算法推导时自动激活。
   涵盖方案先行与审阅确认铁律、苏格拉底式需求收敛协议 (Socratic Refinement)、
   附带自动化检验指令的微任务拆解 (Bite-Sized Verifiable Tasks)、完成前铁证验证门禁 (Verification Evidence Gate)、
   严禁静默重试与兜底补偿、复杂算法标准 LaTeX 公式推导、领域建模 (ER/索引/分表) 及有限状态机闭环。
